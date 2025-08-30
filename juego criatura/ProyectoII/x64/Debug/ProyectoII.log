@@ -1,0 +1,9 @@
+﻿  ConsolaObservador.cpp
+  Criatura.cpp
+  Entorno.cpp
+  Interfaz.cpp
+C:\Users\Usuario\OneDrive - Universidad Nacional de Costa Rica\2025\Progra 2\Trabajos\ProyectoII\Interfaz.cpp(13,15): warning C4244: 'argumento': conversión de 'time_t' a 'unsigned int'; posible pérdida de datos
+  Main.cpp
+  Recurso.cpp
+  Generando código...
+  ProyectoII.vcxproj -> C:\Users\Usuario\OneDrive - Universidad Nacional de Costa Rica\2025\Progra 2\Trabajos\ProyectoII\x64\Debug\ProyectoII.exe
